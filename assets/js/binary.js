@@ -1,4 +1,4 @@
-// meta={"simUrl":"https://trg-arcade.userpxt.io/v4.1.33/---simulator","cdnUrl":"https://cdn.makecode.com","version":"0.0.1","target":"arcade","targetVersion":"4.1.33","repo":"ilyas-dotcom-ux/flying-van"}
+// meta={"simUrl":"https://trg-arcade.userpxt.io/v4.1.33/---simulator","cdnUrl":"https://cdn.makecode.com","version":"0.0.2","target":"arcade","targetVersion":"4.1.33","repo":"ilyas-dotcom-ux/flying-van"}
 // total=2290981 new=2.28% cached=74.29% other=23.43%
 (function (ectx) {
 'use strict';
@@ -626,7 +626,7 @@ const pxsim_pxtrt = pxsim.pxtrt;
 const pxsim_numops = pxsim.numops;
 
 
-function _main___P273177(s) {
+function _main___P273190(s) {
 let r0 = s.r0, step = s.pc;
 s.pc = -1;
 
@@ -1146,13 +1146,13 @@ switch (step) {
     return leave(s, r0)
   default: oops()
 } } }
-_main___P273177.info = {"start":0,"length":0,"line":0,"column":0,"endLine":0,"endColumn":0,"fileName":"main.ts","functionName":"<main>","argumentNames":[]}
-_main___P273177.continuations = [  ]
+_main___P273190.info = {"start":0,"length":0,"line":0,"column":0,"endLine":0,"endColumn":0,"fileName":"main.ts","functionName":"<main>","argumentNames":[]}
+_main___P273190.continuations = [  ]
 
-function _main___P273177_mk(s) {
+function _main___P273190_mk(s) {
     checkStack(s.depth);
     return {
-        parent: s, fn: _main___P273177, depth: s.depth + 1,
+        parent: s, fn: _main___P273190, depth: s.depth + 1,
         pc: 0, retval: undefined, r0: undefined, overwrittenPC: false, lambdaArgs: null,
   tmp_0: undefined,
   tmp_1: undefined,
@@ -62569,5 +62569,5 @@ const sprites_BaseSpriteSayRenderer__C250495_VT = mkVTable({
 
 const breakpoints = setupDebugger(1, ["bomb___252662","bomb___252667","bomb_1___252666","bomb_2___252665","bomb_3___252664","master_bomb___252663","mySprite___252668"])
 
-return _main___P273177
+return _main___P273190
 })
